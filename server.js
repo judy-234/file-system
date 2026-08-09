@@ -11,9 +11,6 @@ app.use(cors());
 app.use(express.json());
 
 
-// ========================================
-// GET - Display all products
-// ========================================
 
 app.get("/products", (req, res) => {
 
@@ -38,9 +35,7 @@ app.get("/products", (req, res) => {
 });
 
 
-// ========================================
-// POST - Add a new product
-// ========================================
+
 
 app.post("/products", (req, res) => {
 
@@ -86,9 +81,7 @@ app.post("/products", (req, res) => {
 });
 
 
-// ========================================
-// PUT - Update a product
-// ========================================
+
 
 app.put("/products/:id", (req, res) => {
 
@@ -146,9 +139,6 @@ app.put("/products/:id", (req, res) => {
 });
 
 
-// ========================================
-// DELETE - Delete a product
-// ========================================
 
 app.delete("/products/:id", (req, res) => {
 
@@ -198,9 +188,6 @@ app.delete("/products/:id", (req, res) => {
 });
 
 
-// ========================================
-// START SERVER
-// ========================================
 
 app.listen(PORT, () => {
 
