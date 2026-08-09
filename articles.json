@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "name": "Mouse",
+    "category": "Electronics",
+    "price": 800,
+    "quantity": 20
+  },
+  {
+    "id": 3,
+    "name": "Notebook",
+    "category": "Stationery",
+    "price": 100,
+    "quantity": 50
+  }
+]
